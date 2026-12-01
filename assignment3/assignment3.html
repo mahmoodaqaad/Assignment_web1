@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="مقال عن HTML الدلالي">
+    <meta name="author" content="Mahmood aqaad">
+    <meta name="keywords" content="HTML, Semantic HTML, Web Development">
+
+    <meta property="og:title" content="HTML الدلالي">
+    <meta property="og:description" content="اهمية العناصر الدلالية في صفحات الويب">
+    <meta property="og:image" content="images/html.jpg">
+    <meta property="og:type" content="article">
+
+    <title>HTML الدلالي</title>
+</head>
+
+<body id="top">
+
+    <a href="#main-content">تخطى الى المحتوى الرئيسي</a>
+
+    <header>
+        <h1>مدونتي التقنية</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#article" aria-current="page">المقالات</a></li>
+                <li><a href="#about">عن الكاتب</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+
+    <main id="main-content">
+
+        <nav aria-label="Breadcrumb">
+            <a href="#">الرئيسية</a>
+            &rsaquo;
+            <a href="#article">المقالات</a>
+            &rsaquo;
+            HTML الدلالي
+        </nav>
+        <article id="article">
+
+            <header>
+                <h2>HTML الدلالي</h2>
+
+                <p>
+                    الكاتب: محمود العقاد
+                </p>
+
+                <p>
+                    تاريخ النشر:
+                    <time datetime="2026-12-01">1 ديسمبر 2026</time>
+                </p>
+
+                <p>
+                    مدة القراءة:
+                    <time datetime="PT5M">5 دقائق</time>
+                </p>
+            </header>
+
+            <figure>
+                <img src="./image.jpg" alt="صورة توضح عناصر HTML الدلالية" width="500">
+
+                <figcaption>
+                    العناصر الدلالية في HTML
+                </figcaption>
+            </figure>
+            <hr>
+            <section>
+                <h3>ما هو HTML الدلالي؟</h3>
+
+                <p>
+                    هو استخدام عناصر HTML حسب وظيفة كل عنصر
+                    بدلا من استخدام div في جميع اجزاء الصفحة.
+                </p>
+
+                <p>
+                    مثلا نستخدم &lt;header&gt; للترويسة
+                    و &lt;main&gt; للمحتوى الرئيسي
+                    و &lt;footer&gt; لتذييل الصفحة.
+                </p>
+            </section>
+            <hr>
+            <section>
+                <h3>اهمية HTML الدلالي</h3>
+
+                <p>
+                    يساعد على تنظيم الكود وجعله اسهل في القراءة
+                    ويساعد محركات البحث على فهم محتوى الصفحة.
+                </p>
+
+                <p>
+                    كما يساعد الاشخاص الذين يستخدمون قارئ الشاشة
+                    في التنقل بين اجزاء الصفحة.
+                </p>
+            </section>
+            <hr>
+            <section>
+                <h3>
+
+                    شرح HTML الدلالي والوسائط
+                </h3>
+
+                <iframe src="https://www.youtube.com/embed/iJmym9Ooq9o" width="560" height="315" title="Semantic HTML & Multimedia
+" allowfullscreen>
+                </iframe>
+            </section>
+            <hr>
+            <section>
+                <h3>الاسئلة الشائعة</h3>
+
+                <details open>
+                    <summary>ما الفرق بين div و section؟</summary>
+                    <p>
+                        div عنصر عام اما section فيستخدم لتقسيم المحتوى
+                        الى اقسام لها معنى.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>هل يمكن استخدام اكثر من main؟</summary>
+                    <p>
+                        نستخدم عنصر main مرة واحدة للمحتوى الرئيسي للصفحة.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>هل العناصر الدلالية تغير تصميم الصفحة؟</summary>
+                    <p>
+                        لا، الهدف منها تنظيم المحتوى وتوضيح وظيفة العناصر.
+                    </p>
+                </details>
+
+            </section>
+
+            <footer>
+                <p>كتب بواسطة محمود العقاد</p>
+            </footer>
+
+        </article>
+
+        <aside>
+
+            <h3>مقالات ذات صلة</h3>
+
+            <ul>
+                <li><a href="#">اساسيات HTML</a></li>
+                <li><a href="#">النماذج والتحقق من البيانات</a></li>
+                <li><a href="#">الوسائط المتعددة</a></li>
+            </ul>
+            <hr>
+            <section id="about">
+                <h3>عن الكاتب</h3>
+
+                <p>
+                    طالب في جامعة الاقصى تخصص هندسة النظم الذكية والحاسوب
+                    واعمل في مجال تطوير الويب.
+                </p>
+            </section>
+
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+
+        <address>
+            للتواصل عبر البريد الالكتروني:
+            <a href="mailto:mahmmodaqaad@gmail.com">mahmmodaqaad@gmail.com</a>
+        </address>
+
+        <p>&copy; 2026 مدونتي التقنية</p>
+
+        <a href="#top">العودة الى الاعلى &uarr;</a>
+
+    </footer>
+
+</body>
+
+</html>
