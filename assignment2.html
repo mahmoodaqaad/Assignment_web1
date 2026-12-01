@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment: Build a Complete Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Assignment: Build a Complete Registration Form</h1>
+
+    <form action="/register" method="POST" enctype="multipart/form-data">
+
+        <div>
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <div>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required minlength="3">
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required minlength="8"
+                        placeholder="Min 8 characters">
+                </div>
+
+                <div>
+                    <label for="confirm-password">Confirm Password:</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required minlength="8">
+                </div>
+
+                <div>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Contact Information</legend>
+
+                <div>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="059-123-4567"
+                        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 059-123-4567">
+                </div>
+
+                <div>
+                    <label for="address">Address:</label>
+                    <textarea id="address" name="address" rows="3" cols="40"></textarea>
+                </div>
+
+                <div>
+                    <label for="city">City:</label>
+                    <select id="city" name="city">
+                        <option value="">-- Select City --</option>
+                        <option value="gaza">Gaza</option>
+                        <option value="khanyounis">Khan Younis</option>
+                        <option value="rafah">Rafah</option>
+                        <option value="deiralbalah">Deir Al-Balah</option>
+                        <option value="jabalia">Jabalia</option>
+                    </select>
+                </div>
+
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Preferences</legend>
+
+                <div>
+                    Gender:
+                </div>
+
+                <div>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                </div>
+
+                <div>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </div>
+
+                <div>
+                    Interests:
+                </div>
+
+                <div>
+                    <input type="checkbox" id="coding" name="interests" value="coding">
+                    <label for="coding">Coding</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="design" name="interests" value="design">
+                    <label for="design">Design</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="gaming" name="interests" value="gaming">
+                    <label for="gaming">Gaming</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="reading" name="interests" value="reading">
+                    <label for="reading">Reading</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="sports" name="interests" value="sports">
+                    <label for="sports">Sports</label>
+                </div>
+
+                <div>
+                    <label for="skill">Skill Level (1-10):</label>
+                    <input type="range" id="skill" name="skill" min="1" max="10" value="5">
+                </div>
+
+            </fieldset>
+        </div>
+
+        <div>
+            <label for="photo">Profile Picture:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+        </div>
+
+        <div>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the Terms and Conditions</label>
+        </div>
+
+        <div>
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+        </div>
+
+    </form>
+
+</body>
+
+</html>
